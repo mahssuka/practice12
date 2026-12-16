@@ -44,8 +44,9 @@ function card(project, number) {
     addLink(actions, 'Открыть работу ↗', project.demo);
     addLink(actions, 'Исходный код ↗', project.repo);
     body.append(actions);
-  } else {
-    body.append(element('p', 'Ссылка будет добавлена', 'pending'));
+  }
+  if (!project.demo) {
+    body.append(element('p', 'Ссылка на приложение будет добавлена', 'pending'));
   }
   row.append(title, body);
   return row;

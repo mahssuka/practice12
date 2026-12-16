@@ -10,13 +10,11 @@
 
 ## Мои проекты
 
-1. Мой первый сайт
-2. Браузерная игра
-3. Habit RPG
-4. Telegram Smart Tracker
-5. MovieMatch
-
-Окончательные названия, описания и ссылки нужно сверить с материалами каждой работы.
+1. [Мой первый сайт](https://mahssuka.github.io/dafsdfsdfsdd/)
+2. [Змейка](https://mahssuka.github.io/practice2/)
+3. [Hero Habit](https://mahssuka.github.io/practice3/)
+4. [Фокус](https://script.google.com/macros/s/AKfycbylw6ekZP387Wd90uX8gewJx1yG8LAPfsHlvaiOkLM0hCBGpmhGGWFuLfNjFpYBSMpU/exec) · [Исходный код](https://github.com/mahssuka/practice4)
+5. MovieMatch — ссылка будет добавлена.
 
 ## Технологии и запуск
 
