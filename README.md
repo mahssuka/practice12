@@ -6,7 +6,7 @@
 
 ## О проекте
 
-Портфолио для практики №12. Работы представлены списком с фильтром по направлениям. Щелчок по строке раскрывает описание и ссылки, когда они добавлены.
+Портфолио для практики №12. Работы представлены списком с фильтром по направлениям. Щелчок по строке раскрывает описание и ссылки.
 
 ## Мои проекты
 
@@ -14,7 +14,7 @@
 2. [Змейка](https://mahssuka.github.io/practice2/)
 3. [Hero Habit](https://mahssuka.github.io/practice3/)
 4. [Фокус](https://script.google.com/macros/s/AKfycbylw6ekZP387Wd90uX8gewJx1yG8LAPfsHlvaiOkLM0hCBGpmhGGWFuLfNjFpYBSMpU/exec) · [Исходный код](https://github.com/mahssuka/practice4)
-5. MovieMatch — ссылка будет добавлена.
+5. [КиноСеанс](https://kinoseans-ufvzfdbmxqpzcexcpfjsc9.streamlit.app/) · [Исходный код](https://github.com/mahssuka/Kinoseans)
 
 ## Технологии и запуск
 

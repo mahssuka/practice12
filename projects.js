@@ -41,13 +41,13 @@ const projects = [
     "change": "Поиск по части названия в браузере и через команду /find."
   },
   {
-    "title": "MovieMatch",
+    "title": "КиноСеанс",
     "type": "Сервисы",
-    "text": "Пятая практика по получению данных из внешнего API.",
-    "demo": "",
-    "repo": "",
+    "text": "Подбирает до трёх фильмов из TMDB по настроению, компании, году выпуска и рейтингу. Поиск можно уточнить по языку оригинала и длительности.",
+    "demo": "https://kinoseans-ufvzfdbmxqpzcexcpfjsc9.streamlit.app/",
+    "repo": "https://github.com/mahssuka/Kinoseans",
     "image": "",
     "learned": "",
-    "change": ""
+    "change": "Фильтры по максимальной длительности и языку оригинала. Исходный ответ TMDB можно посмотреть в JSON."
   }
 ];
