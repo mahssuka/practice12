@@ -46,7 +46,7 @@ const projects = [
     "text": "Подбирает до трёх фильмов из TMDB по настроению, компании, году выпуска и рейтингу. Поиск можно уточнить по языку оригинала и длительности.",
     "demo": "https://kinoseans-ufvzfdbmxqpzcexcpfjsc9.streamlit.app/",
     "repo": "https://github.com/mahssuka/Kinoseans",
-    "image": "",
+    "image": "images/kinoseans.jpg",
     "learned": "",
     "change": "Фильтры по максимальной длительности и языку оригинала. Исходный ответ TMDB можно посмотреть в JSON."
   }
